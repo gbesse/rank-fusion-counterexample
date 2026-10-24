@@ -1,0 +1,1 @@
+DESCRIPTION = {'fr': 'Expliquer les changements de classement provoqués par la fusion RRF', 'en': 'Explain ranking changes caused by RRF fusion', 'es': 'Explicar cambios de clasificación causados por fusión RRF'}

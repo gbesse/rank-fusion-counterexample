@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rank-fusion-counterexample"
+version = "0.1.0a1"
+description = "FR: Expliquer les changements de classement provoqués par la fusion RRF | EN: Explain ranking changes caused by RRF fusion | ES: Explicar cambios de clasificación causados por fusión RRF"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+rank-fusion-counterexample = "rank_fusion_counterexample.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["rank_fusion_counterexample*"]
