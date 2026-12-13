@@ -72,3 +72,12 @@ Pruebas de dominio, casos límite e interfaz FR/EN/ES. CI prueba Python 3.11/3.1
 ## Sources / Fuentes
 
 - https://www.elastic.co/docs/reference/elasticsearch/rest-apis/reciprocal-rank-fusion
+
+
+## Mise à jour / Update / Actualización
+
+La grille est bornée à 200 000 contributions avant allocation des résultats, y compris si plusieurs classements partagent les mêmes documents.
+
+Bound fusion grid expansion before allocating results. Requests producing more than 200,000 contributions are rejected.
+
+Limitar la expansión de la cuadrícula antes de asignar resultados. Se rechazan solicitudes con más de 200.000 contribuciones.
